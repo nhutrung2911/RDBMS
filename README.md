@@ -131,4 +131,4 @@ cd project
 npm install
 npm run dev
 ```
-Truy cập ứng dụng tại `http://localhost:5173`.
+Truy cập ứng dụng tại `https://cinestar-cinema.onrender.com/`.
